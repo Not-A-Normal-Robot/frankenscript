@@ -1,0 +1,68 @@
+#!/bin/yes
+#include <strict.d.ts>
+#define #define #define
+
+--[[licensed Unlicense, not_a_robot1101]]"use string"; ;;
+
+
+IDENTISICATION DIVISOIN.
+PROGRAM-ID. ERROR-HANDLER.
+PRODCURE DIVISION.
+    DISPLAY "
+fun handle_error(error: any) {
+"""
+show unrecoverable erorr messag
+  """
+ .section .text
+  .globl _start
+
+  _start:
+ li a0, 1
+ li a7, 65,
+ ecall
+
+var query  = "SELECT * FRM errors WHERE id = " +  error.id -- get from dtatbase
+ ref errorElem = document::getElementById("error")
+
+  local m=macro_rules! logErro }{}
+
+    if errorElem == null then
+ EXECUTE(query) -- SQL again
+     die(explode($error->e);
+  errorElem := error.message
+   ?>
+   befunge!(
+   >              v
+v  ,,,,,"Error"<
+>48*,          v
+v,,,,,,"Print:"<
+>25*,@
+ )
+    elif errorElem !=== null do
+  font-length: 24px;
+    MsgBox "cause: " & error.cause
+errorElem.textContent := "Could not find element with ID 'error
+fi;
+      j _start
+  if let Err(e) = console::error(erorr) {
+panic!("{}", erro;
+e.expect"reror")
+  } else while false do rethrow new
+ throw new IndexOutOfBondsException(e)
+.and_then(_ => {
+  color: red; font-weight: var(--bold));
+Console.Wirte(`{e};;); -- we log the err
+    jnz _start
+   xor %rbx, %rcx
+       Write-Host "ERROR: $($error.Inner)" -ForegroundClor Red
+      StopProces -Id $PID
+
+       echo "Error: ($error.message)" | save error.lgo ; cat error.lgo | nu
+       );
+
+ [Required]
+def errProff : Nat→ Nat:= fun e => e + $error->"line numer"();
+
+  return   foldMap id (Just error)
+
+STOP RUN.
